@@ -39,3 +39,9 @@ User.find_or_create_by!(email_address: "admin@carpetstore.com") do |user|
   user.password_confirmation = "admin123"
   user.admin = true
 end
+
+User.find_or_create_by!(email_address: "admin2@carpetstore.com") do |user|
+  user.password = "admin456"
+  user.password_confirmation = "admin456"
+  user.admin = true
+end
