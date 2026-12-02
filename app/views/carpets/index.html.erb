@@ -10,7 +10,7 @@
       <div class="filter-group">
         <strong>Категорія</strong>
         <div style="margin-top: 8px;">
-          <% ["Кімнатний килим", "Доріжка", "Вхідний килим", "Килими для ванної"].each do |cat| %>
+          <% ["Кімнатний килим", "Доріжка", "Вхідний килим", "Килими для ванної", "Автомобілі"].each do |cat| %>
             <label>
               <input type="checkbox" name="categories[]" value="<%= cat %>" <%= "checked" if params[:categories]&.include?(cat) %>>
               <%= cat %>
